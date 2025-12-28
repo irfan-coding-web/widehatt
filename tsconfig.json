@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/layout.js", "app/page.jsx", "app/api/upload/route.js", "components/theme-provider.jsx", "components/UploadBox.jsx", "components/Text-area.jsx", "components/analysis-chart.jsx", "app/dashboard/history/[id]/page.jsx"  ],
   "exclude": ["node_modules"]
 }
